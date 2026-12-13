@@ -1,0 +1,3351 @@
+{
+ "generatedAt": "2026-12-13T20:43:15.822Z",
+ "vacancies": [
+  {
+   "id": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "level": "Middle",
+   "team": "Hiring Platform",
+   "location": "Yerevan",
+   "format": "Гибрид",
+   "summary": "Building the candidate account and the recruiter dashboard: React, TypeScript, design system, accessibility.",
+   "requiredSkills": [
+    {
+     "name": "JavaScript",
+     "aliases": [
+      "javascript",
+      "js",
+      "es6",
+      "ecmascript"
+     ]
+    },
+    {
+     "name": "TypeScript",
+     "aliases": [
+      "typescript",
+      "ts"
+     ]
+    },
+    {
+     "name": "React",
+     "aliases": [
+      "react",
+      "react.js",
+      "reactjs"
+     ]
+    },
+    {
+     "name": "HTML",
+     "aliases": [
+      "html",
+      "html5"
+     ]
+    },
+    {
+     "name": "CSS",
+     "aliases": [
+      "css",
+      "css3",
+      "scss",
+      "sass"
+     ]
+    },
+    {
+     "name": "Git",
+     "aliases": [
+      "git"
+     ]
+    },
+    {
+     "name": "REST API",
+     "aliases": [
+      "rest api",
+      "rest",
+      "restful"
+     ]
+    }
+   ],
+   "niceSkills": [
+    {
+     "name": "Next.js",
+     "aliases": [
+      "next.js",
+      "nextjs"
+     ]
+    },
+    {
+     "name": "Redux",
+     "aliases": [
+      "redux",
+      "redux toolkit",
+      "zustand"
+     ]
+    },
+    {
+     "name": "Testing",
+     "aliases": [
+      "testing",
+      "тестирование",
+      "jest",
+      "vitest",
+      "testing library",
+      "unit-тест"
+     ]
+    },
+    {
+     "name": "Webpack",
+     "aliases": [
+      "webpack",
+      "vite"
+     ]
+    }
+   ],
+   "minYears": 2,
+   "requiresHigherEducation": false,
+   "active": true,
+   "createdAt": "2026-11-02T09:00:00.000Z"
+  },
+  {
+   "id": "v-backend",
+   "title": "Python Backend Developer",
+   "category": "Backend",
+   "level": "Middle",
+   "team": "Resume Analysis Service",
+   "location": "Gyumri",
+   "format": "Удалённо",
+   "summary": "Designing APIs and document-processing services, integrating ML models, working with queues and databases.",
+   "requiredSkills": [
+    {
+     "name": "Python",
+     "aliases": [
+      "python"
+     ]
+    },
+    {
+     "name": "Django",
+     "aliases": [
+      "django",
+      "drf",
+      "django rest framework"
+     ]
+    },
+    {
+     "name": "FastAPI",
+     "aliases": [
+      "fastapi"
+     ]
+    },
+    {
+     "name": "PostgreSQL",
+     "aliases": [
+      "postgresql",
+      "postgres",
+      "постгрес"
+     ]
+    },
+    {
+     "name": "Docker",
+     "aliases": [
+      "docker"
+     ]
+    },
+    {
+     "name": "REST API",
+     "aliases": [
+      "rest api",
+      "rest",
+      "restful"
+     ]
+    },
+    {
+     "name": "Git",
+     "aliases": [
+      "git"
+     ]
+    }
+   ],
+   "niceSkills": [
+    {
+     "name": "Redis",
+     "aliases": [
+      "redis"
+     ]
+    },
+    {
+     "name": "Celery",
+     "aliases": [
+      "celery"
+     ]
+    },
+    {
+     "name": "Kubernetes",
+     "aliases": [
+      "kubernetes",
+      "k8s"
+     ]
+    },
+    {
+     "name": "CI/CD",
+     "aliases": [
+      "ci/cd",
+      "gitlab ci",
+      "github actions"
+     ]
+    }
+   ],
+   "minYears": 3,
+   "requiresHigherEducation": true,
+   "active": true,
+   "createdAt": "2026-11-05T09:00:00.000Z"
+  },
+  {
+   "id": "v-qa",
+   "title": "QA Engineer",
+   "category": "QA",
+   "level": "Junior",
+   "team": "Product Quality",
+   "location": "Vanadzor",
+   "format": "Офис",
+   "summary": "Manual and automated testing of web apps, writing test cases and bug reports, taking part in releases.",
+   "requiredSkills": [
+    {
+     "name": "Test cases",
+     "aliases": [
+      "test cases",
+      "тест-кейсы",
+      "тест-кейс",
+      "test case",
+      "checklist",
+      "тестовая документация",
+      "чек-лист"
+     ]
+    },
+    {
+     "name": "Bug reports",
+     "aliases": [
+      "bug reports",
+      "баг-репорты",
+      "баг-репорт",
+      "bug report",
+      "jira"
+     ]
+    },
+    {
+     "name": "SQL",
+     "aliases": [
+      "sql"
+     ]
+    },
+    {
+     "name": "Postman",
+     "aliases": [
+      "postman",
+      "api-тестирование"
+     ]
+    },
+    {
+     "name": "DevTools",
+     "aliases": [
+      "devtools",
+      "chrome devtools",
+      "инструменты разработчика"
+     ]
+    }
+   ],
+   "niceSkills": [
+    {
+     "name": "Python",
+     "aliases": [
+      "python"
+     ]
+    },
+    {
+     "name": "Selenium",
+     "aliases": [
+      "selenium",
+      "playwright",
+      "cypress"
+     ]
+    },
+    {
+     "name": "Git",
+     "aliases": [
+      "git"
+     ]
+    }
+   ],
+   "minYears": 0,
+   "requiresHigherEducation": false,
+   "active": true,
+   "createdAt": "2026-11-10T09:00:00.000Z"
+  },
+  {
+   "id": "v-analyst",
+   "title": "Data Analyst",
+   "category": "Data и ML",
+   "level": "Middle",
+   "team": "HR Analytics",
+   "location": "Yerevan",
+   "format": "Гибрид",
+   "summary": "Hiring funnel metrics, dashboards for managers, A/B tests and hiring quality research.",
+   "requiredSkills": [
+    {
+     "name": "SQL",
+     "aliases": [
+      "sql"
+     ]
+    },
+    {
+     "name": "Python",
+     "aliases": [
+      "python"
+     ]
+    },
+    {
+     "name": "Pandas",
+     "aliases": [
+      "pandas"
+     ]
+    },
+    {
+     "name": "Statistics",
+     "aliases": [
+      "statistics",
+      "statistical",
+      "статистика",
+      "статистический",
+      "математическая статистика",
+      "a/b",
+      "a/b-тест"
+     ]
+    },
+    {
+     "name": "BI",
+     "aliases": [
+      "bi",
+      "power bi",
+      "tableau",
+      "datalens",
+      "superset",
+      "metabase"
+     ]
+    }
+   ],
+   "niceSkills": [
+    {
+     "name": "Airflow",
+     "aliases": [
+      "airflow"
+     ]
+    },
+    {
+     "name": "ClickHouse",
+     "aliases": [
+      "clickhouse"
+     ]
+    },
+    {
+     "name": "Machine Learning",
+     "aliases": [
+      "machine learning",
+      "ml",
+      "машинное обучение",
+      "scikit-learn"
+     ]
+    }
+   ],
+   "minYears": 2,
+   "requiresHigherEducation": true,
+   "active": true,
+   "createdAt": "2026-11-12T09:00:00.000Z"
+  },
+  {
+   "id": "v-designer",
+   "title": "UX/UI Designer",
+   "category": "Дизайн",
+   "level": "Middle",
+   "team": "Product Design",
+   "location": "Yerevan",
+   "format": "Удалённо",
+   "summary": "Designing flows for candidates and recruiters, evolving the design system, user research.",
+   "requiredSkills": [
+    {
+     "name": "Figma",
+     "aliases": [
+      "figma"
+     ]
+    },
+    {
+     "name": "Prototyping",
+     "aliases": [
+      "prototyping",
+      "prototype",
+      "прототипирование",
+      "прототип",
+      "прототипы",
+      "wireframe"
+     ]
+    },
+    {
+     "name": "UX research",
+     "aliases": [
+      "ux research",
+      "user research",
+      "user interviews",
+      "usability",
+      "ux-исследования",
+      "custdev",
+      "юзабилити",
+      "интервью с пользователями",
+      "ux-исследование"
+     ]
+    },
+    {
+     "name": "Design system",
+     "aliases": [
+      "design system",
+      "дизайн-система",
+      "ui kit",
+      "ui-кит"
+     ]
+    },
+    {
+     "name": "Responsive design",
+     "aliases": [
+      "responsive design",
+      "responsive",
+      "адаптивный дизайн",
+      "адаптив"
+     ]
+    }
+   ],
+   "niceSkills": [
+    {
+     "name": "HTML",
+     "aliases": [
+      "html",
+      "html5"
+     ]
+    },
+    {
+     "name": "CSS",
+     "aliases": [
+      "css"
+     ]
+    },
+    {
+     "name": "Accessibility",
+     "aliases": [
+      "accessibility",
+      "доступность",
+      "wcag",
+      "a11y"
+     ]
+    }
+   ],
+   "minYears": 2,
+   "requiresHigherEducation": false,
+   "active": true,
+   "createdAt": "2026-11-15T09:00:00.000Z"
+  },
+  {
+   "id": "v-devops",
+   "title": "DevOps Engineer",
+   "category": "DevOps",
+   "level": "Senior",
+   "team": "Infrastructure",
+   "location": "Yerevan",
+   "format": "Гибрид",
+   "summary": "Infrastructure as code, CI/CD, monitoring and service reliability, ML inference support.",
+   "requiredSkills": [
+    {
+     "name": "Linux",
+     "aliases": [
+      "linux"
+     ]
+    },
+    {
+     "name": "Docker",
+     "aliases": [
+      "docker"
+     ]
+    },
+    {
+     "name": "Kubernetes",
+     "aliases": [
+      "kubernetes",
+      "k8s"
+     ]
+    },
+    {
+     "name": "CI/CD",
+     "aliases": [
+      "ci/cd",
+      "gitlab ci",
+      "github actions",
+      "jenkins"
+     ]
+    },
+    {
+     "name": "Terraform",
+     "aliases": [
+      "terraform"
+     ]
+    },
+    {
+     "name": "Prometheus",
+     "aliases": [
+      "prometheus",
+      "grafana",
+      "monitoring",
+      "мониторинг"
+     ]
+    }
+   ],
+   "niceSkills": [
+    {
+     "name": "Ansible",
+     "aliases": [
+      "ansible"
+     ]
+    },
+    {
+     "name": "AWS",
+     "aliases": [
+      "aws",
+      "yandex cloud",
+      "cloud",
+      "облако"
+     ]
+    },
+    {
+     "name": "Python / Bash",
+     "aliases": [
+      "python / bash",
+      "python",
+      "bash"
+     ]
+    }
+   ],
+   "minYears": 5,
+   "requiresHigherEducation": false,
+   "active": true,
+   "createdAt": "2026-11-18T09:00:00.000Z"
+  }
+ ],
+ "applications": [
+  {
+   "id": "a-01",
+   "vacancyId": "v-frontend",
+   "name": "Anna Hakobyan",
+   "email": "a.hakobyan@example.am",
+   "resumeFileName": "Hakobyan_resume.pdf",
+   "resumeText": "Anna Hakobyan\nFrontend Developer\na.hakobyan@example.am · +374 91 345 678\n\nSkills\nJavaScript, TypeScript, React, Redux Toolkit, HTML, CSS, SCSS, Git, REST API, Vitest, Vite\n\nWork experience\n03.2022 — present  Digital Solutions LLC, Yerevan, Frontend Developer\n— Moved the customer account from JavaScript to TypeScript and React, reduced production errors by 35%\n— Built a component library used by three product teams\n— Covered critical flows with Vitest and Testing Library tests\n07.2020 — 02.2022  Pixel Web Studio, Yerevan, Junior Layout Developer\n— Responsive landing pages with HTML and SCSS\n— REST API integration, working with Git\n\nEducation\nBachelor of Software Engineering, National Polytechnic University of Armenia, 2020",
+   "coverLetter": "Hello! I am interested in the Frontend Developer vacancy in the hiring platform team: building a clear interface for candidates is close to my heart. For the last three years I have been writing React and TypeScript, led the migration of a large account to typed code and built a component library. I would be glad to discuss how I can help your design system.",
+   "analysis": {
+    "score": 93,
+    "band": "high",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 100,
+      "detail": "7 из 7 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 75,
+      "detail": "3 из 4 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 6,5 года опыта, требуется от 2 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 90,
+      "detail": "Указано высшее образование"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 80,
+      "detail": "Не хватает: объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 85,
+      "detail": "360 символов, упомянута вакансия, навыков из требований: 2"
+     }
+    ],
+    "matchedRequired": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "HTML",
+     "CSS",
+     "Git",
+     "REST API"
+    ],
+    "missingRequired": [],
+    "matchedNice": [
+     "Redux",
+     "Testing",
+     "Webpack"
+    ],
+    "missingNice": [
+     "Next.js"
+    ],
+    "yearsDetected": 6.5,
+    "recommendations": [
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Next.js",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 4
+     }
+    ],
+    "strengths": [
+     "Покрывает 7 из 7 ключевых навыков",
+     "Опыт около 6,5 года при требовании от 2 лет",
+     "Дополнительно: Redux, Testing, Webpack",
+     "Есть измеримые результаты в описании опыта",
+     "Подробное, адресное сопроводительное письмо"
+    ],
+    "risks": [],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "invited",
+   "submittedAt": "2026-12-12T16:43:15.822Z",
+   "notes": "Strong portfolio, schedule a technical interview on Thursday.",
+   "demo": true
+  },
+  {
+   "id": "a-02",
+   "vacancyId": "v-frontend",
+   "name": "Davit Grigoryan",
+   "email": "d.grigoryan@example.am",
+   "resumeFileName": "Grigoryan_resume.pdf",
+   "resumeText": "Davit Grigoryan\nJavaScript Developer\nd.grigoryan@example.am\n\nSkills\nJavaScript, React, HTML, CSS, jQuery\n\nWork experience\n09.2023 — present  Freelance, Web Developer\n— Maintaining an online store on React\n— Building new pages from mockups\n\nEducation\nFrontend Developer course, Armenian Code Academy, 2023",
+   "coverLetter": "Good afternoon, please consider my application.",
+   "analysis": {
+    "score": 57,
+    "band": "partial",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 57,
+      "detail": "4 из 7 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 0,
+      "detail": "0 из 4 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 3,3 года опыта, требуется от 2 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 80,
+      "detail": "Указаны курсы, высшее образование не найдено"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 60,
+      "detail": "Не хватает: измеримые результаты, объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 30,
+      "detail": "47 символов"
+     }
+    ],
+    "matchedRequired": [
+     "JavaScript",
+     "React",
+     "HTML",
+     "CSS"
+    ],
+    "missingRequired": [
+     "TypeScript",
+     "Git",
+     "REST API"
+    ],
+    "matchedNice": [],
+    "missingNice": [
+     "Next.js",
+     "Redux",
+     "Testing",
+     "Webpack"
+    ],
+    "yearsDetected": 3.3,
+    "recommendations": [
+     {
+      "id": "required",
+      "priority": "high",
+      "target": "resume",
+      "title": "Добавьте обязательные навыки: TypeScript, Git, REST API",
+      "text": "Если у вас есть такой опыт, назовите технологию прямо и опишите, где применяли: проект, задача, результат. Работодатель ищет эти слова в первую очередь.",
+      "gain": 17
+     },
+     {
+      "id": "letter-short",
+      "priority": "medium",
+      "target": "letter",
+      "title": "Сделайте письмо подробнее",
+      "text": "Сейчас письмо слишком короткое. Оптимально 500–1500 символов: мотивация, релевантный опыт, готовность к собеседованию.",
+      "gain": 4
+     },
+     {
+      "id": "letter-skills",
+      "priority": "medium",
+      "target": "letter",
+      "title": "Упомяните в письме 2–3 ключевых навыка",
+      "text": "Свяжите свой опыт с требованиями вакансии: например, JavaScript, TypeScript, React. Одно предложение с конкретным примером работает лучше списка.",
+      "gain": 2
+     },
+     {
+      "id": "achievements",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Добавьте измеримые результаты",
+      "text": "Вместо «занимался оптимизацией» напишите «ускорил загрузку страницы на 40%». Цифры делают опыт проверяемым.",
+      "gain": 1
+     },
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Next.js, Redux, Testing, Webpack",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 15
+     },
+     {
+      "id": "letter-role",
+      "priority": "low",
+      "target": "letter",
+      "title": "Назовите вакансию в письме",
+      "text": "Письмо выглядит универсальным. Упомяните «Frontend Developer» и то, чем вас привлекла именно эта позиция.",
+      "gain": 1
+     }
+    ],
+    "strengths": [
+     "Покрывает 4 из 7 ключевых навыков",
+     "Опыт около 3,3 года при требовании от 2 лет"
+    ],
+    "risks": [
+     "Не найдены навыки: TypeScript, Git, REST API"
+    ],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "new",
+   "submittedAt": "2026-12-13T15:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-03",
+   "vacancyId": "v-frontend",
+   "name": "Lilit Sargsyan",
+   "email": "lilit.sargsyan@example.am",
+   "resumeFileName": "Sargsyan_resume.pdf",
+   "resumeText": "Lilit Sargsyan\nSenior Frontend Engineer\nlilit.sargsyan@example.am · +374 77 220 114\n\nSkills\nTypeScript, JavaScript, React, Next.js, Zustand, HTML, CSS, Git, REST, Jest, Webpack\n\nWork experience\n01.2021 — present  Atlas Fintech, Yerevan, Lead Frontend Developer\n— Led the move to Next.js, cut first render time by 48%\n— Introduced code review and shared ESLint rules for 12 developers\n06.2018 — 12.2020  North Wind Agency, Gyumri, Frontend Developer\n— React SPAs for 20+ clients\n— Webpack build setup\n\nEducation\nMaster of Applied Informatics, Yerevan State University, 2018",
+   "coverLetter": "Hello! I am applying for the Frontend Developer vacancy. I have six years of commercial experience with React and TypeScript, and for the last years I have been responsible for frontend architecture and performance. I would like to work on an HR product: such interfaces are hard because of large tables and filters, and I love exactly these tasks.",
+   "analysis": {
+    "score": 97,
+    "band": "high",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 100,
+      "detail": "7 из 7 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 100,
+      "detail": "4 из 4 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 8,6 года опыта, требуется от 2 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 90,
+      "detail": "Указано высшее образование"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 80,
+      "detail": "Не хватает: объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 85,
+      "detail": "348 символов, упомянута вакансия, навыков из требований: 2"
+     }
+    ],
+    "matchedRequired": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "HTML",
+     "CSS",
+     "Git",
+     "REST API"
+    ],
+    "missingRequired": [],
+    "matchedNice": [
+     "Next.js",
+     "Redux",
+     "Testing",
+     "Webpack"
+    ],
+    "missingNice": [],
+    "yearsDetected": 8.6,
+    "recommendations": [
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     }
+    ],
+    "strengths": [
+     "Покрывает 7 из 7 ключевых навыков",
+     "Опыт около 8,6 года при требовании от 2 лет",
+     "Дополнительно: Next.js, Redux, Testing, Webpack",
+     "Есть измеримые результаты в описании опыта",
+     "Подробное, адресное сопроводительное письмо"
+    ],
+    "risks": [],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "review",
+   "submittedAt": "2026-12-11T14:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-04",
+   "vacancyId": "v-backend",
+   "name": "Aram Petrosyan",
+   "email": "aram.petrosyan@example.am",
+   "resumeFileName": "Petrosyan_resume.pdf",
+   "resumeText": "Aram Petrosyan\nPython Developer\naram.petrosyan@example.am · +374 93 118 901\n\nSkills\nPython, Django, DRF, FastAPI, PostgreSQL, Redis, Celery, Docker, GitLab CI, Git\n\nWork experience\n02.2021 — present  DocScan LLC, Yerevan, Backend Developer\n— Designed the REST API of a document recognition service on FastAPI, up to 300 requests per second\n— Moved heavy jobs to Celery queues, reduced API response time 3x\n09.2019 — 01.2021  Logist Startup, Python Developer\n— Backend on Django and PostgreSQL\n— Containerised services with Docker\n\nEducation\nBachelor of Applied Mathematics and Informatics, Yerevan State University, 2019",
+   "coverLetter": "Good afternoon! The Python Backend Developer vacancy in the resume analysis service caught my attention: for the last three years I have been processing documents with FastAPI and Django on PostgreSQL. I am ready to tell you how we scaled recognition and built queues on Celery.",
+   "analysis": {
+    "score": 93,
+    "band": "high",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 100,
+      "detail": "7 из 7 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 75,
+      "detail": "3 из 4 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 7,3 года опыта, требуется от 3 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 90,
+      "detail": "Указано высшее образование"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 80,
+      "detail": "Не хватает: объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 85,
+      "detail": "278 символов, упомянута вакансия, навыков из требований: 4"
+     }
+    ],
+    "matchedRequired": [
+     "Python",
+     "Django",
+     "FastAPI",
+     "PostgreSQL",
+     "Docker",
+     "REST API",
+     "Git"
+    ],
+    "missingRequired": [],
+    "matchedNice": [
+     "Redis",
+     "Celery",
+     "CI/CD"
+    ],
+    "missingNice": [
+     "Kubernetes"
+    ],
+    "yearsDetected": 7.3,
+    "recommendations": [
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Kubernetes",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 4
+     }
+    ],
+    "strengths": [
+     "Покрывает 7 из 7 ключевых навыков",
+     "Опыт около 7,3 года при требовании от 3 лет",
+     "Дополнительно: Redis, Celery, CI/CD",
+     "Есть измеримые результаты в описании опыта",
+     "Подробное, адресное сопроводительное письмо"
+    ],
+    "risks": [],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "review",
+   "submittedAt": "2026-12-10T13:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-05",
+   "vacancyId": "v-backend",
+   "name": "Mariam Avetisyan",
+   "email": "m.avetisyan@example.am",
+   "resumeFileName": "Avetisyan_resume.pdf",
+   "resumeText": "Mariam Avetisyan\nJunior Python developer\nm.avetisyan@example.am\n\nSkills\nPython, Flask, SQLite, Git\n\nWork experience\n06.2025 — present  Alpha Soft LLC, Intern Developer\n— Wrote internal automation scripts in Python\n\nEducation\nBachelor, Russian-Armenian University, 2025",
+   "coverLetter": "",
+   "analysis": {
+    "score": 34,
+    "band": "low",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 29,
+      "detail": "2 из 7 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 0,
+      "detail": "0 из 4 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 53,
+      "detail": "Найдено около 1,6 года, требуется от 3 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 90,
+      "detail": "Указано высшее образование"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 60,
+      "detail": "Не хватает: измеримые результаты, объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 0,
+      "detail": "Сопроводительное письмо не добавлено"
+     }
+    ],
+    "matchedRequired": [
+     "Python",
+     "Git"
+    ],
+    "missingRequired": [
+     "Django",
+     "FastAPI",
+     "PostgreSQL",
+     "Docker",
+     "REST API"
+    ],
+    "matchedNice": [],
+    "missingNice": [
+     "Redis",
+     "Celery",
+     "Kubernetes",
+     "CI/CD"
+    ],
+    "yearsDetected": 1.6,
+    "recommendations": [
+     {
+      "id": "required",
+      "priority": "high",
+      "target": "resume",
+      "title": "Добавьте обязательные навыки: Django, FastAPI, PostgreSQL, Docker, REST API",
+      "text": "Если у вас есть такой опыт, назовите технологию прямо и опишите, где применяли: проект, задача, результат. Работодатель ищет эти слова в первую очередь.",
+      "gain": 29
+     },
+     {
+      "id": "letter-missing",
+      "priority": "high",
+      "target": "letter",
+      "title": "Напишите сопроводительное письмо",
+      "text": "3–5 предложений: почему вам интересна вакансия «Python Backend Developer», какой похожей задачей вы гордитесь и чем будете полезны команде.",
+      "gain": 10
+     },
+     {
+      "id": "experience-gap",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Покажите опыт, которого может не хватать",
+      "text": "Требуется от 3 лет. Добавьте стажировки, фриланс, pet-проекты и open source с датами: это тоже практический опыт.",
+      "gain": 9
+     },
+     {
+      "id": "achievements",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Добавьте измеримые результаты",
+      "text": "Вместо «занимался оптимизацией» напишите «ускорил загрузку страницы на 40%». Цифры делают опыт проверяемым.",
+      "gain": 1
+     },
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Redis, Celery, Kubernetes, CI/CD",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 15
+     }
+    ],
+    "strengths": [
+     "Покрывает 2 из 7 ключевых навыков"
+    ],
+    "risks": [
+     "Не найдены навыки: Django, FastAPI, PostgreSQL, Docker, REST API",
+     "Опыт меньше требуемого: около 1,6 года при требовании от 3 лет",
+     "Нет сопроводительного письма"
+    ],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "new",
+   "submittedAt": "2026-12-12T12:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-06",
+   "vacancyId": "v-qa",
+   "name": "Artur Harutyunyan",
+   "email": "a.harutyunyan@example.am",
+   "resumeFileName": "Harutyunyan_resume.pdf",
+   "resumeText": "Artur Harutyunyan\nQA Tester\na.harutyunyan@example.am · +374 98 777 123\n\nSkills\nTest cases, Checklists, Bug reports, Jira, SQL, Postman, Chrome DevTools, Python, Playwright\n\nWork experience\n10.2024 — present  Online Cashbox LLC, Vanadzor, Junior QA\n— Wrote more than 400 test cases for the web account\n— Found and filed 150+ bug reports in Jira\n\nEducation\nQA Engineer course, Armenian Code Academy, 2024",
+   "coverLetter": "Hello! I want to grow as a QA Engineer in your product quality team. For a year I have been testing a web account: writing test cases, checking APIs in Postman, and I have started automation with Python and Playwright.",
+   "analysis": {
+    "score": 90,
+    "band": "high",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 100,
+      "detail": "5 из 5 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 67,
+      "detail": "2 из 3 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 2,3 года опыта"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 80,
+      "detail": "Указаны курсы, высшее образование не найдено"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 60,
+      "detail": "Не хватает: измеримые результаты, объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 85,
+      "detail": "218 символов, упомянута вакансия, навыков из требований: 2"
+     }
+    ],
+    "matchedRequired": [
+     "Test cases",
+     "Bug reports",
+     "SQL",
+     "Postman",
+     "DevTools"
+    ],
+    "missingRequired": [],
+    "matchedNice": [
+     "Python",
+     "Selenium"
+    ],
+    "missingNice": [
+     "Git"
+    ],
+    "yearsDetected": 2.3,
+    "recommendations": [
+     {
+      "id": "achievements",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Добавьте измеримые результаты",
+      "text": "Вместо «занимался оптимизацией» напишите «ускорил загрузку страницы на 40%». Цифры делают опыт проверяемым.",
+      "gain": 1
+     },
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Git",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 5
+     }
+    ],
+    "strengths": [
+     "Покрывает 5 из 5 ключевых навыков",
+     "Дополнительно: Python, Selenium",
+     "Подробное, адресное сопроводительное письмо"
+    ],
+    "risks": [],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "invited",
+   "submittedAt": "2026-12-09T20:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-07",
+   "vacancyId": "v-qa",
+   "name": "Ani Mkrtchyan",
+   "email": "ani.mkrtchyan@example.am",
+   "resumeFileName": "Mkrtchyan_resume.pdf",
+   "resumeText": "Ani Mkrtchyan\nBeginner tester\nani.mkrtchyan@example.am\n\nSkills\nTesting, Excel",
+   "coverLetter": "I want to work in IT.",
+   "analysis": {
+    "score": 24,
+    "band": "low",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 0,
+      "detail": "0 из 5 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 0,
+      "detail": "0 из 3 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 70,
+      "detail": "Не удалось определить стаж: нет периодов работы с датами"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 50,
+      "detail": "Образование не указано"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 40,
+      "detail": "Не хватает: раздел «Опыт», измеримые результаты, объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 30,
+      "detail": "21 символ"
+     }
+    ],
+    "matchedRequired": [],
+    "missingRequired": [
+     "Test cases",
+     "Bug reports",
+     "SQL",
+     "Postman",
+     "DevTools"
+    ],
+    "matchedNice": [],
+    "missingNice": [
+     "Python",
+     "Selenium",
+     "Git"
+    ],
+    "yearsDetected": null,
+    "recommendations": [
+     {
+      "id": "required",
+      "priority": "high",
+      "target": "resume",
+      "title": "Добавьте обязательные навыки: Test cases, Bug reports, SQL, Postman, DevTools",
+      "text": "Если у вас есть такой опыт, назовите технологию прямо и опишите, где применяли: проект, задача, результат. Работодатель ищет эти слова в первую очередь.",
+      "gain": 40
+     },
+     {
+      "id": "letter-short",
+      "priority": "medium",
+      "target": "letter",
+      "title": "Сделайте письмо подробнее",
+      "text": "Сейчас письмо слишком короткое. Оптимально 500–1500 символов: мотивация, релевантный опыт, готовность к собеседованию.",
+      "gain": 4
+     },
+     {
+      "id": "letter-skills",
+      "priority": "medium",
+      "target": "letter",
+      "title": "Упомяните в письме 2–3 ключевых навыка",
+      "text": "Свяжите свой опыт с требованиями вакансии: например, Test cases, Bug reports, SQL. Одно предложение с конкретным примером работает лучше списка.",
+      "gain": 2
+     },
+     {
+      "id": "achievements",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Добавьте измеримые результаты",
+      "text": "Вместо «занимался оптимизацией» напишите «ускорил загрузку страницы на 40%». Цифры делают опыт проверяемым.",
+      "gain": 1
+     },
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Python, Selenium, Git",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 15
+     },
+     {
+      "id": "education",
+      "priority": "low",
+      "target": "resume",
+      "title": "Укажите образование или курсы",
+      "text": "Добавьте учебное заведение, специальность и год окончания, а также профильные курсы и сертификаты.",
+      "gain": 5
+     },
+     {
+      "id": "letter-role",
+      "priority": "low",
+      "target": "letter",
+      "title": "Назовите вакансию в письме",
+      "text": "Письмо выглядит универсальным. Упомяните «QA Engineer» и то, чем вас привлекла именно эта позиция.",
+      "gain": 1
+     }
+    ],
+    "strengths": [],
+    "risks": [
+     "Не найдены навыки: Test cases, Bug reports, SQL, Postman, DevTools",
+     "Стаж не определён: нет дат работы"
+    ],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "rejected",
+   "submittedAt": "2026-12-07T19:43:15.822Z",
+   "notes": "No basic skills yet, offer an internship in spring.",
+   "demo": true
+  },
+  {
+   "id": "a-08",
+   "vacancyId": "v-analyst",
+   "name": "Narek Vardanyan",
+   "email": "n.vardanyan@example.am",
+   "resumeFileName": "Vardanyan_resume.pdf",
+   "resumeText": "Narek Vardanyan\nData Analyst\nn.vardanyan@example.am · +374 94 400 556\n\nSkills\nSQL, Python, Pandas, NumPy, A/B tests, statistics, Power BI, ClickHouse, Airflow\n\nWork experience\n04.2021 — present  Basket Marketplace, Yerevan, Data Analyst\n— Built sales funnel dashboards in Power BI for 6 departments\n— Ran 30+ A/B tests, one of them increased cart conversion by 7%\n\nEducation\nMaster of Data Science, American University of Armenia, 2021",
+   "coverLetter": "Hello! I am applying for the Data Analyst vacancy in HR Analytics. I would like to apply my experience with funnels and A/B tests to hiring: SQL, Python and Pandas are my everyday tools.",
+   "analysis": {
+    "score": 89,
+    "band": "high",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 100,
+      "detail": "5 из 5 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 67,
+      "detail": "2 из 3 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 5,8 года опыта, требуется от 2 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 90,
+      "detail": "Указано высшее образование"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 80,
+      "detail": "Не хватает: объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 55,
+      "detail": "186 символов, упомянута вакансия, навыков из требований: 4"
+     }
+    ],
+    "matchedRequired": [
+     "SQL",
+     "Python",
+     "Pandas",
+     "Statistics",
+     "BI"
+    ],
+    "missingRequired": [],
+    "matchedNice": [
+     "Airflow",
+     "ClickHouse"
+    ],
+    "missingNice": [
+     "Machine Learning"
+    ],
+    "yearsDetected": 5.8,
+    "recommendations": [
+     {
+      "id": "letter-short",
+      "priority": "medium",
+      "target": "letter",
+      "title": "Сделайте письмо подробнее",
+      "text": "Сейчас письмо слишком короткое. Оптимально 500–1500 символов: мотивация, релевантный опыт, готовность к собеседованию.",
+      "gain": 4
+     },
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Machine Learning",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 5
+     }
+    ],
+    "strengths": [
+     "Покрывает 5 из 5 ключевых навыков",
+     "Опыт около 5,8 года при требовании от 2 лет",
+     "Дополнительно: Airflow, ClickHouse",
+     "Есть измеримые результаты в описании опыта"
+    ],
+    "risks": [],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "new",
+   "submittedAt": "2026-12-13T18:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-09",
+   "vacancyId": "v-analyst",
+   "name": "Kristine Ghazaryan",
+   "email": "k.ghazaryan@example.am",
+   "resumeFileName": "Ghazaryan_resume.pdf",
+   "resumeText": "Kristine Ghazaryan\nMarketing Analyst\nk.ghazaryan@example.am\n\nSkills\nExcel, SQL, Google Analytics, Tableau\n\nWork experience\n09.2022 — present  Mediaplan Agency, Analyst\n— Reports on advertising campaigns\n— Visualisation in Tableau\n\nEducation\nBachelor of Marketing, Armenian State University of Economics, 2022",
+   "coverLetter": "Good afternoon! I am considering the Data Analyst position and have experience with SQL and Tableau.",
+   "analysis": {
+    "score": 54,
+    "band": "partial",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 40,
+      "detail": "2 из 5 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 0,
+      "detail": "0 из 3 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 4,3 года опыта, требуется от 2 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 90,
+      "detail": "Указано высшее образование"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 60,
+      "detail": "Не хватает: измеримые результаты, объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 55,
+      "detail": "100 символов, упомянута вакансия, навыков из требований: 2"
+     }
+    ],
+    "matchedRequired": [
+     "SQL",
+     "BI"
+    ],
+    "missingRequired": [
+     "Python",
+     "Pandas",
+     "Statistics"
+    ],
+    "matchedNice": [],
+    "missingNice": [
+     "Airflow",
+     "ClickHouse",
+     "Machine Learning"
+    ],
+    "yearsDetected": 4.3,
+    "recommendations": [
+     {
+      "id": "required",
+      "priority": "high",
+      "target": "resume",
+      "title": "Добавьте обязательные навыки: Python, Pandas, Statistics",
+      "text": "Если у вас есть такой опыт, назовите технологию прямо и опишите, где применяли: проект, задача, результат. Работодатель ищет эти слова в первую очередь.",
+      "gain": 24
+     },
+     {
+      "id": "letter-short",
+      "priority": "medium",
+      "target": "letter",
+      "title": "Сделайте письмо подробнее",
+      "text": "Сейчас письмо слишком короткое. Оптимально 500–1500 символов: мотивация, релевантный опыт, готовность к собеседованию.",
+      "gain": 4
+     },
+     {
+      "id": "achievements",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Добавьте измеримые результаты",
+      "text": "Вместо «занимался оптимизацией» напишите «ускорил загрузку страницы на 40%». Цифры делают опыт проверяемым.",
+      "gain": 1
+     },
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Airflow, ClickHouse, Machine Learning",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 15
+     }
+    ],
+    "strengths": [
+     "Покрывает 2 из 5 ключевых навыков",
+     "Опыт около 4,3 года при требовании от 2 лет"
+    ],
+    "risks": [
+     "Не найдены навыки: Python, Pandas, Statistics"
+    ],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "review",
+   "submittedAt": "2026-12-08T17:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-10",
+   "vacancyId": "v-designer",
+   "name": "Mane Karapetyan",
+   "email": "m.karapetyan@example.am",
+   "resumeFileName": "Karapetyan_resume.pdf",
+   "resumeText": "Mane Karapetyan\nProduct Designer\nm.karapetyan@example.am · +374 55 901 234\n\nSkills\nFigma, prototyping, UX research, user interviews, design system, responsive design, WCAG\n\nWork experience\n05.2021 — present  Learn EdTech, Yerevan, UX/UI Designer\n— Built a design system of 120 components in Figma\n— Ran 40 user interviews, the onboarding redesign increased activation by 18%\n\nEducation\nGraphic Design, Yerevan State Academy of Fine Arts, 2020",
+   "coverLetter": "Hello! The UX/UI Designer vacancy in your team matches what I do: research, prototyping and the design system. I would especially like to design a clear flow for candidates.",
+   "analysis": {
+    "score": 79,
+    "band": "good",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 100,
+      "detail": "5 из 5 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 33,
+      "detail": "1 из 3 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 5,7 года опыта, требуется от 2 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 50,
+      "detail": "Образование не указано"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 80,
+      "detail": "Не хватает: объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 55,
+      "detail": "173 символа, упомянута вакансия, навыков из требований: 2"
+     }
+    ],
+    "matchedRequired": [
+     "Figma",
+     "Prototyping",
+     "UX research",
+     "Design system",
+     "Responsive design"
+    ],
+    "missingRequired": [],
+    "matchedNice": [
+     "Accessibility"
+    ],
+    "missingNice": [
+     "HTML",
+     "CSS"
+    ],
+    "yearsDetected": 5.7,
+    "recommendations": [
+     {
+      "id": "letter-short",
+      "priority": "medium",
+      "target": "letter",
+      "title": "Сделайте письмо подробнее",
+      "text": "Сейчас письмо слишком короткое. Оптимально 500–1500 символов: мотивация, релевантный опыт, готовность к собеседованию.",
+      "gain": 4
+     },
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: HTML, CSS",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 10
+     },
+     {
+      "id": "education",
+      "priority": "low",
+      "target": "resume",
+      "title": "Укажите образование или курсы",
+      "text": "Добавьте учебное заведение, специальность и год окончания, а также профильные курсы и сертификаты.",
+      "gain": 5
+     }
+    ],
+    "strengths": [
+     "Покрывает 5 из 5 ключевых навыков",
+     "Опыт около 5,7 года при требовании от 2 лет",
+     "Дополнительно: Accessibility",
+     "Есть измеримые результаты в описании опыта"
+    ],
+    "risks": [],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "new",
+   "submittedAt": "2026-12-12T17:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-11",
+   "vacancyId": "v-devops",
+   "name": "Tigran Manukyan",
+   "email": "t.manukyan@example.am",
+   "resumeFileName": "Manukyan_resume.pdf",
+   "resumeText": "Tigran Manukyan\nDevOps Engineer\nt.manukyan@example.am · +374 99 600 708\n\nSkills\nLinux, Docker, Kubernetes, GitLab CI, Terraform, Ansible, Prometheus, Grafana, AWS, Bash\n\nWork experience\n03.2019 — present  Stratus Cloud, Yerevan, DevOps Engineer\n— Moved 40 services to Kubernetes, cut release time from 2 hours to 15 minutes\n— Described the infrastructure in Terraform, set up Prometheus and Grafana monitoring\n08.2016 — 02.2019  Vostok Bank, Linux System Administrator\n— Administered 200+ servers\n— Automation with Ansible and Bash\n\nEducation\nInformation Security, National Polytechnic University of Armenia, 2016",
+   "coverLetter": "Good afternoon! I am applying for the DevOps Engineer position. I have worked with Linux infrastructure for eight years, the last five with Kubernetes and Terraform. I would like to support ML inference: we had a similar project with GPU nodes.",
+   "analysis": {
+    "score": 97,
+    "band": "high",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 100,
+      "detail": "6 из 6 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 100,
+      "detail": "3 из 3 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 10,4 года опыта, требуется от 5 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 90,
+      "detail": "Указано высшее образование"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 80,
+      "detail": "Не хватает: объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 85,
+      "detail": "244 символа, упомянута вакансия, навыков из требований: 3"
+     }
+    ],
+    "matchedRequired": [
+     "Linux",
+     "Docker",
+     "Kubernetes",
+     "CI/CD",
+     "Terraform",
+     "Prometheus"
+    ],
+    "missingRequired": [],
+    "matchedNice": [
+     "Ansible",
+     "AWS",
+     "Python / Bash"
+    ],
+    "missingNice": [],
+    "yearsDetected": 10.4,
+    "recommendations": [
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     }
+    ],
+    "strengths": [
+     "Покрывает 6 из 6 ключевых навыков",
+     "Опыт около 10,4 года при требовании от 5 лет",
+     "Дополнительно: Ansible, AWS, Python / Bash",
+     "Есть измеримые результаты в описании опыта",
+     "Подробное, адресное сопроводительное письмо"
+    ],
+    "risks": [],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "invited",
+   "submittedAt": "2026-12-11T16:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-12",
+   "vacancyId": "v-devops",
+   "name": "Gor Simonyan",
+   "email": "g.simonyan@example.am",
+   "resumeFileName": "Simonyan_resume.pdf",
+   "resumeText": "Gor Simonyan\nSystem Administrator\ng.simonyan@example.am\n\nSkills\nLinux, Docker, Bash, Zabbix\n\nWork experience\n01.2023 — present  TechnoService LLC, System Administrator\n— Office infrastructure support\n— Deploying services in Docker",
+   "coverLetter": "",
+   "analysis": {
+    "score": 42,
+    "band": "partial",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 33,
+      "detail": "2 из 6 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 33,
+      "detail": "1 из 3 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 80,
+      "detail": "Найдено около 4 лет, требуется от 5 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 50,
+      "detail": "Образование не указано"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 60,
+      "detail": "Не хватает: измеримые результаты, объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 0,
+      "detail": "Сопроводительное письмо не добавлено"
+     }
+    ],
+    "matchedRequired": [
+     "Linux",
+     "Docker"
+    ],
+    "missingRequired": [
+     "Kubernetes",
+     "CI/CD",
+     "Terraform",
+     "Prometheus"
+    ],
+    "matchedNice": [
+     "Python / Bash"
+    ],
+    "missingNice": [
+     "Ansible",
+     "AWS"
+    ],
+    "yearsDetected": 4,
+    "recommendations": [
+     {
+      "id": "required",
+      "priority": "high",
+      "target": "resume",
+      "title": "Добавьте обязательные навыки: Kubernetes, CI/CD, Terraform, Prometheus",
+      "text": "Если у вас есть такой опыт, назовите технологию прямо и опишите, где применяли: проект, задача, результат. Работодатель ищет эти слова в первую очередь.",
+      "gain": 27
+     },
+     {
+      "id": "letter-missing",
+      "priority": "high",
+      "target": "letter",
+      "title": "Напишите сопроводительное письмо",
+      "text": "3–5 предложений: почему вам интересна вакансия «DevOps Engineer», какой похожей задачей вы гордитесь и чем будете полезны команде.",
+      "gain": 10
+     },
+     {
+      "id": "experience-gap",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Покажите опыт, которого может не хватать",
+      "text": "Требуется от 5 лет. Добавьте стажировки, фриланс, pet-проекты и open source с датами: это тоже практический опыт.",
+      "gain": 4
+     },
+     {
+      "id": "achievements",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Добавьте измеримые результаты",
+      "text": "Вместо «занимался оптимизацией» напишите «ускорил загрузку страницы на 40%». Цифры делают опыт проверяемым.",
+      "gain": 1
+     },
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Ansible, AWS",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 10
+     },
+     {
+      "id": "education",
+      "priority": "low",
+      "target": "resume",
+      "title": "Укажите образование или курсы",
+      "text": "Добавьте учебное заведение, специальность и год окончания, а также профильные курсы и сертификаты.",
+      "gain": 5
+     }
+    ],
+    "strengths": [
+     "Покрывает 2 из 6 ключевых навыков",
+     "Дополнительно: Python / Bash"
+    ],
+    "risks": [
+     "Не найдены навыки: Kubernetes, CI/CD, Terraform, Prometheus",
+     "Опыт меньше требуемого: около 4 лет при требовании от 5 лет",
+     "Нет сопроводительного письма"
+    ],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "new",
+   "submittedAt": "2026-12-10T15:43:15.822Z",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "a-13",
+   "vacancyId": "v-frontend",
+   "name": "Sona Poghosyan",
+   "email": "s.poghosyan@example.am",
+   "resumeFileName": "Poghosyan_resume.pdf",
+   "resumeText": "Sona Poghosyan\nFrontend Developer\ns.poghosyan@example.am · +374 91 345 001\n\nSkills\nJavaScript, TypeScript, React, HTML, CSS, Git\n\nWork experience\n02.2024 — present  City Services LLC, Yerevan, Frontend Developer\n— Building service booking forms with React and TypeScript\n— Fixed 60+ WCAG accessibility issues\n\nEducation\nBachelor, Yerevan State University, 2023",
+   "coverLetter": "Hello! I would like to join the hiring platform team as a Frontend Developer. I have worked with React and TypeScript for almost two years and done a lot of work on forms and accessibility.",
+   "analysis": {
+    "score": 72,
+    "band": "good",
+    "criteria": [
+     {
+      "key": "required",
+      "label": "Ключевые навыки",
+      "weight": 40,
+      "score": 86,
+      "detail": "6 из 7 обязательных навыков"
+     },
+     {
+      "key": "nice",
+      "label": "Дополнительные навыки",
+      "weight": 15,
+      "score": 0,
+      "detail": "0 из 4 желательных навыков"
+     },
+     {
+      "key": "experience",
+      "label": "Опыт работы",
+      "weight": 20,
+      "score": 100,
+      "detail": "Найдено около 2,9 года опыта, требуется от 2 лет"
+     },
+     {
+      "key": "education",
+      "label": "Образование",
+      "weight": 10,
+      "score": 90,
+      "detail": "Указано высшее образование"
+     },
+     {
+      "key": "structure",
+      "label": "Структура резюме",
+      "weight": 5,
+      "score": 60,
+      "detail": "Не хватает: измеримые результаты, объём (слишком коротко)"
+     },
+     {
+      "key": "letter",
+      "label": "Сопроводительное письмо",
+      "weight": 10,
+      "score": 55,
+      "detail": "189 символов, упомянута вакансия, навыков из требований: 2"
+     }
+    ],
+    "matchedRequired": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "HTML",
+     "CSS",
+     "Git"
+    ],
+    "missingRequired": [
+     "REST API"
+    ],
+    "matchedNice": [],
+    "missingNice": [
+     "Next.js",
+     "Redux",
+     "Testing",
+     "Webpack"
+    ],
+    "yearsDetected": 2.9,
+    "recommendations": [
+     {
+      "id": "required",
+      "priority": "high",
+      "target": "resume",
+      "title": "Добавьте обязательные навыки: REST API",
+      "text": "Если у вас есть такой опыт, назовите технологию прямо и опишите, где применяли: проект, задача, результат. Работодатель ищет эти слова в первую очередь.",
+      "gain": 6
+     },
+     {
+      "id": "letter-short",
+      "priority": "medium",
+      "target": "letter",
+      "title": "Сделайте письмо подробнее",
+      "text": "Сейчас письмо слишком короткое. Оптимально 500–1500 символов: мотивация, релевантный опыт, готовность к собеседованию.",
+      "gain": 4
+     },
+     {
+      "id": "achievements",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Добавьте измеримые результаты",
+      "text": "Вместо «занимался оптимизацией» напишите «ускорил загрузку страницы на 40%». Цифры делают опыт проверяемым.",
+      "gain": 1
+     },
+     {
+      "id": "too-short",
+      "priority": "medium",
+      "target": "resume",
+      "title": "Резюме слишком короткое",
+      "text": "Опишите 2–3 последних места работы: задачи, стек, результаты. Оптимальный объём — одна-две страницы.",
+      "gain": 1
+     },
+     {
+      "id": "nice",
+      "priority": "low",
+      "target": "resume",
+      "title": "Будет плюсом: Next.js, Redux, Testing, Webpack",
+      "text": "Эти навыки не обязательны, но выделят вас среди других кандидатов. Укажите их, если есть хотя бы учебный опыт.",
+      "gain": 15
+     }
+    ],
+    "strengths": [
+     "Покрывает 6 из 7 ключевых навыков",
+     "Опыт около 2,9 года при требовании от 2 лет"
+    ],
+    "risks": [
+     "Не найдены навыки: REST API"
+    ],
+    "analyzedAt": "2026-12-13T20:43:15.822Z"
+   },
+   "status": "new",
+   "submittedAt": "2026-12-13T14:43:15.822Z",
+   "notes": "",
+   "demo": true
+  }
+ ],
+ "users": [
+  {
+   "id": "u-hr-1",
+   "name": "Irina Hovhannisyan",
+   "email": "hr.hovhannisyan@example.am",
+   "role": "hr",
+   "status": "approved",
+   "createdAt": "2026-10-01T09:00:00.000Z",
+   "active": true
+  },
+  {
+   "id": "u-hr-2",
+   "name": "Armen Gevorgyan",
+   "email": "hr.gevorgyan@example.am",
+   "role": "hr",
+   "status": "approved",
+   "createdAt": "2026-10-14T09:00:00.000Z",
+   "active": true
+  },
+  {
+   "id": "u-admin",
+   "name": "Administrator",
+   "email": "admin@example.am",
+   "role": "admin",
+   "status": "approved",
+   "createdAt": "2026-09-20T09:00:00.000Z",
+   "active": true
+  },
+  {
+   "id": "u-a-01",
+   "name": "Anna Hakobyan",
+   "email": "a.hakobyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-12T16:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-02",
+   "name": "Davit Grigoryan",
+   "email": "d.grigoryan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-13T15:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-03",
+   "name": "Lilit Sargsyan",
+   "email": "lilit.sargsyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-11T14:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-04",
+   "name": "Aram Petrosyan",
+   "email": "aram.petrosyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-10T13:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-05",
+   "name": "Mariam Avetisyan",
+   "email": "m.avetisyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-12T12:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-06",
+   "name": "Artur Harutyunyan",
+   "email": "a.harutyunyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-09T20:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-07",
+   "name": "Ani Mkrtchyan",
+   "email": "ani.mkrtchyan@example.am",
+   "role": "candidate",
+   "status": "banned",
+   "createdAt": "2026-12-07T19:43:15.822Z",
+   "active": false
+  },
+  {
+   "id": "u-a-08",
+   "name": "Narek Vardanyan",
+   "email": "n.vardanyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-13T18:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-09",
+   "name": "Kristine Ghazaryan",
+   "email": "k.ghazaryan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-08T17:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-10",
+   "name": "Mane Karapetyan",
+   "email": "m.karapetyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-12T17:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-11",
+   "name": "Tigran Manukyan",
+   "email": "t.manukyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-11T16:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-12",
+   "name": "Gor Simonyan",
+   "email": "g.simonyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-10T15:43:15.822Z",
+   "active": true
+  },
+  {
+   "id": "u-a-13",
+   "name": "Sona Poghosyan",
+   "email": "s.poghosyan@example.am",
+   "role": "candidate",
+   "status": "approved",
+   "createdAt": "2026-12-13T14:43:15.822Z",
+   "active": true
+  }
+ ],
+ "checks": [
+  {
+   "id": "c-v-frontend-0",
+   "at": "2026-12-13T20:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "score": 38,
+   "submitted": true,
+   "demo": true
+  },
+  {
+   "id": "c-v-backend-5",
+   "at": "2026-12-13T20:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-backend",
+   "title": "Python Backend Developer",
+   "category": "Backend",
+   "score": 54,
+   "submitted": true,
+   "demo": true
+  },
+  {
+   "id": "c-v-analyst-1",
+   "at": "2026-12-13T18:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-analyst",
+   "title": "Data Analyst",
+   "category": "Data и ML",
+   "score": 54,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-analyst-4",
+   "at": "2026-12-12T20:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-analyst",
+   "title": "Data Analyst",
+   "category": "Data и ML",
+   "score": 65,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-out-0-0",
+   "at": "2026-12-12T20:43:15.822Z",
+   "source": "url",
+   "vacancyId": null,
+   "title": "1C Developer",
+   "category": "Backend",
+   "score": 58,
+   "submitted": false,
+   "url": "https://staff.am/en/jobs/000000001",
+   "draft": {
+    "title": "1C Developer",
+    "category": "Backend",
+    "level": "Middle",
+    "team": "—",
+    "location": "Yerevan",
+    "format": "Офис",
+    "summary": "Customising 1C:ERP and 1C:Payroll configurations, integrations with external systems.",
+    "requiredSkills": [
+     {
+      "name": "1C",
+      "aliases": [
+       "1c",
+       "1с",
+       "1с:предприятие"
+      ]
+     },
+     {
+      "name": "SQL",
+      "aliases": [
+       "sql"
+      ]
+     },
+     {
+      "name": "1C:ERP",
+      "aliases": [
+       "1c:erp",
+       "erp"
+      ]
+     },
+     {
+      "name": "Integrations",
+      "aliases": [
+       "integrations",
+       "http services",
+       "data exchange"
+      ]
+     }
+    ],
+    "niceSkills": [
+     {
+      "name": "1C:Payroll",
+      "aliases": [
+       "1c:payroll",
+       "зуп"
+      ]
+     },
+     {
+      "name": "Git",
+      "aliases": [
+       "git"
+      ]
+     }
+    ],
+    "minYears": 2,
+    "requiresHigherEducation": false
+   },
+   "demo": true
+  },
+  {
+   "id": "c-v-devops-0",
+   "at": "2026-12-12T18:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-devops",
+   "title": "DevOps Engineer",
+   "category": "DevOps",
+   "score": 65,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-frontend-3",
+   "at": "2026-12-12T11:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "score": 49,
+   "submitted": true,
+   "demo": true
+  },
+  {
+   "id": "c-out-0-1",
+   "at": "2026-12-11T18:43:15.822Z",
+   "source": "url",
+   "vacancyId": null,
+   "title": "1C Developer",
+   "category": "Backend",
+   "score": 71,
+   "submitted": false,
+   "url": "https://staff.am/en/jobs/000000001",
+   "draft": {
+    "title": "1C Developer",
+    "category": "Backend",
+    "level": "Middle",
+    "team": "—",
+    "location": "Yerevan",
+    "format": "Офис",
+    "summary": "Customising 1C:ERP and 1C:Payroll configurations, integrations with external systems.",
+    "requiredSkills": [
+     {
+      "name": "1C",
+      "aliases": [
+       "1c",
+       "1с",
+       "1с:предприятие"
+      ]
+     },
+     {
+      "name": "SQL",
+      "aliases": [
+       "sql"
+      ]
+     },
+     {
+      "name": "1C:ERP",
+      "aliases": [
+       "1c:erp",
+       "erp"
+      ]
+     },
+     {
+      "name": "Integrations",
+      "aliases": [
+       "integrations",
+       "http services",
+       "data exchange"
+      ]
+     }
+    ],
+    "niceSkills": [
+     {
+      "name": "1C:Payroll",
+      "aliases": [
+       "1c:payroll",
+       "зуп"
+      ]
+     },
+     {
+      "name": "Git",
+      "aliases": [
+       "git"
+      ]
+     }
+    ],
+    "minYears": 2,
+    "requiresHigherEducation": false
+   },
+   "demo": true
+  },
+  {
+   "id": "c-v-frontend-6",
+   "at": "2026-12-11T13:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "score": 60,
+   "submitted": true,
+   "demo": true
+  },
+  {
+   "id": "c-v-qa-2",
+   "at": "2026-12-11T11:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-qa",
+   "title": "QA Engineer",
+   "category": "QA",
+   "score": 60,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-out-1-0",
+   "at": "2026-12-10T15:43:15.822Z",
+   "source": "url",
+   "vacancyId": null,
+   "title": "Rust Developer",
+   "category": "Backend",
+   "score": 39,
+   "submitted": false,
+   "url": "https://www.linkedin.com/jobs/view/0000000001",
+   "draft": {
+    "title": "Rust Developer",
+    "category": "Backend",
+    "level": "Senior",
+    "team": "—",
+    "location": "Yerevan",
+    "format": "Удалённо",
+    "summary": "High-load network services in Rust, async runtime, profiling.",
+    "requiredSkills": [
+     {
+      "name": "Rust",
+      "aliases": [
+       "rust"
+      ]
+     },
+     {
+      "name": "Tokio",
+      "aliases": [
+       "tokio"
+      ]
+     },
+     {
+      "name": "PostgreSQL",
+      "aliases": [
+       "postgresql",
+       "postgres"
+      ]
+     },
+     {
+      "name": "Linux",
+      "aliases": [
+       "linux"
+      ]
+     },
+     {
+      "name": "Git",
+      "aliases": [
+       "git"
+      ]
+     }
+    ],
+    "niceSkills": [
+     {
+      "name": "Kafka",
+      "aliases": [
+       "kafka"
+      ]
+     },
+     {
+      "name": "gRPC",
+      "aliases": [
+       "grpc"
+      ]
+     }
+    ],
+    "minYears": 4,
+    "requiresHigherEducation": false
+   },
+   "demo": true
+  },
+  {
+   "id": "c-v-backend-0",
+   "at": "2026-12-10T13:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-backend",
+   "title": "Python Backend Developer",
+   "category": "Backend",
+   "score": 55,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-designer-1",
+   "at": "2026-12-10T11:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-designer",
+   "title": "UX/UI Designer",
+   "category": "Дизайн",
+   "score": 71,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-out-2-0",
+   "at": "2026-12-09T19:43:15.822Z",
+   "source": "text",
+   "vacancyId": null,
+   "title": "Unity Developer",
+   "category": "Другое",
+   "score": 47,
+   "submitted": false,
+   "draft": {
+    "title": "Unity Developer",
+    "category": "Другое",
+    "level": "Middle",
+    "team": "—",
+    "location": "Gyumri",
+    "format": "Гибрид",
+    "summary": "Mobile games in Unity: game logic, UI, device optimisation.",
+    "requiredSkills": [
+     {
+      "name": "Unity",
+      "aliases": [
+       "unity",
+       "unity3d"
+      ]
+     },
+     {
+      "name": "C#",
+      "aliases": [
+       "c#",
+       "csharp"
+      ]
+     },
+     {
+      "name": "OOP",
+      "aliases": [
+       "oop",
+       "ооп"
+      ]
+     },
+     {
+      "name": "Git",
+      "aliases": [
+       "git"
+      ]
+     }
+    ],
+    "niceSkills": [
+     {
+      "name": "Shaders",
+      "aliases": [
+       "shaders",
+       "shader",
+       "hlsl"
+      ]
+     },
+     {
+      "name": "Zenject",
+      "aliases": [
+       "zenject"
+      ]
+     }
+    ],
+    "minYears": 2,
+    "requiresHigherEducation": false
+   },
+   "demo": true
+  },
+  {
+   "id": "c-v-backend-3",
+   "at": "2026-12-09T15:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-backend",
+   "title": "Python Backend Developer",
+   "category": "Backend",
+   "score": 66,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-frontend-1",
+   "at": "2026-12-08T17:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "score": 61,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-out-0-2",
+   "at": "2026-12-08T16:43:15.822Z",
+   "source": "text",
+   "vacancyId": null,
+   "title": "1C Developer",
+   "category": "Backend",
+   "score": 44,
+   "submitted": false,
+   "draft": {
+    "title": "1C Developer",
+    "category": "Backend",
+    "level": "Middle",
+    "team": "—",
+    "location": "Yerevan",
+    "format": "Офис",
+    "summary": "Customising 1C:ERP and 1C:Payroll configurations, integrations with external systems.",
+    "requiredSkills": [
+     {
+      "name": "1C",
+      "aliases": [
+       "1c",
+       "1с",
+       "1с:предприятие"
+      ]
+     },
+     {
+      "name": "SQL",
+      "aliases": [
+       "sql"
+      ]
+     },
+     {
+      "name": "1C:ERP",
+      "aliases": [
+       "1c:erp",
+       "erp"
+      ]
+     },
+     {
+      "name": "Integrations",
+      "aliases": [
+       "integrations",
+       "http services",
+       "data exchange"
+      ]
+     }
+    ],
+    "niceSkills": [
+     {
+      "name": "1C:Payroll",
+      "aliases": [
+       "1c:payroll",
+       "зуп"
+      ]
+     },
+     {
+      "name": "Git",
+      "aliases": [
+       "git"
+      ]
+     }
+    ],
+    "minYears": 2,
+    "requiresHigherEducation": false
+   },
+   "demo": true
+  },
+  {
+   "id": "c-v-analyst-2",
+   "at": "2026-12-08T15:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-analyst",
+   "title": "Data Analyst",
+   "category": "Data и ML",
+   "score": 77,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-frontend-4",
+   "at": "2026-12-07T19:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "score": 72,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-qa-0",
+   "at": "2026-12-07T17:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-qa",
+   "title": "QA Engineer",
+   "category": "QA",
+   "score": 72,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-devops-1",
+   "at": "2026-12-07T15:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-devops",
+   "title": "DevOps Engineer",
+   "category": "DevOps",
+   "score": 88,
+   "submitted": true,
+   "demo": true
+  },
+  {
+   "id": "c-out-1-1",
+   "at": "2026-12-07T13:43:15.822Z",
+   "source": "url",
+   "vacancyId": null,
+   "title": "Rust Developer",
+   "category": "Backend",
+   "score": 52,
+   "submitted": false,
+   "url": "https://www.linkedin.com/jobs/view/0000000001",
+   "draft": {
+    "title": "Rust Developer",
+    "category": "Backend",
+    "level": "Senior",
+    "team": "—",
+    "location": "Yerevan",
+    "format": "Удалённо",
+    "summary": "High-load network services in Rust, async runtime, profiling.",
+    "requiredSkills": [
+     {
+      "name": "Rust",
+      "aliases": [
+       "rust"
+      ]
+     },
+     {
+      "name": "Tokio",
+      "aliases": [
+       "tokio"
+      ]
+     },
+     {
+      "name": "PostgreSQL",
+      "aliases": [
+       "postgresql",
+       "postgres"
+      ]
+     },
+     {
+      "name": "Linux",
+      "aliases": [
+       "linux"
+      ]
+     },
+     {
+      "name": "Git",
+      "aliases": [
+       "git"
+      ]
+     }
+    ],
+    "niceSkills": [
+     {
+      "name": "Kafka",
+      "aliases": [
+       "kafka"
+      ]
+     },
+     {
+      "name": "gRPC",
+      "aliases": [
+       "grpc"
+      ]
+     }
+    ],
+    "minYears": 4,
+    "requiresHigherEducation": false
+   },
+   "demo": true
+  },
+  {
+   "id": "c-v-qa-3",
+   "at": "2026-12-06T19:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-qa",
+   "title": "QA Engineer",
+   "category": "QA",
+   "score": 83,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-out-3-0",
+   "at": "2026-12-06T14:43:15.822Z",
+   "source": "text",
+   "vacancyId": null,
+   "title": "Technical Writer",
+   "category": "Другое",
+   "score": 74,
+   "submitted": false,
+   "draft": {
+    "title": "Technical Writer",
+    "category": "Другое",
+    "level": "Middle",
+    "team": "—",
+    "location": "Vanadzor",
+    "format": "Удалённо",
+    "summary": "Developer documentation: API guides, release notes, knowledge base.",
+    "requiredSkills": [
+     {
+      "name": "Markdown",
+      "aliases": [
+       "markdown"
+      ]
+     },
+     {
+      "name": "REST API",
+      "aliases": [
+       "rest api",
+       "rest"
+      ]
+     },
+     {
+      "name": "Git",
+      "aliases": [
+       "git"
+      ]
+     },
+     {
+      "name": "English",
+      "aliases": [
+       "english",
+       "английский"
+      ]
+     }
+    ],
+    "niceSkills": [
+     {
+      "name": "OpenAPI",
+      "aliases": [
+       "openapi",
+       "swagger"
+      ]
+     },
+     {
+      "name": "Confluence",
+      "aliases": [
+       "confluence"
+      ]
+     }
+    ],
+    "minYears": 1,
+    "requiresHigherEducation": true
+   },
+   "demo": true
+  },
+  {
+   "id": "c-v-frontend-7",
+   "at": "2026-12-06T10:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "score": 83,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-designer-2",
+   "at": "2026-12-05T19:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-designer",
+   "title": "UX/UI Designer",
+   "category": "Дизайн",
+   "score": 94,
+   "submitted": true,
+   "demo": true
+  },
+  {
+   "id": "c-v-backend-1",
+   "at": "2026-12-05T10:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-backend",
+   "title": "Python Backend Developer",
+   "category": "Backend",
+   "score": 78,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-out-0-3",
+   "at": "2026-12-04T14:43:15.822Z",
+   "source": "url",
+   "vacancyId": null,
+   "title": "1C Developer",
+   "category": "Backend",
+   "score": 63,
+   "submitted": false,
+   "url": "https://staff.am/en/jobs/000000002",
+   "draft": {
+    "title": "1C Developer",
+    "category": "Backend",
+    "level": "Middle",
+    "team": "—",
+    "location": "Yerevan",
+    "format": "Офис",
+    "summary": "Customising 1C:ERP and 1C:Payroll configurations, integrations with external systems.",
+    "requiredSkills": [
+     {
+      "name": "1C",
+      "aliases": [
+       "1c",
+       "1с",
+       "1с:предприятие"
+      ]
+     },
+     {
+      "name": "SQL",
+      "aliases": [
+       "sql"
+      ]
+     },
+     {
+      "name": "1C:ERP",
+      "aliases": [
+       "1c:erp",
+       "erp"
+      ]
+     },
+     {
+      "name": "Integrations",
+      "aliases": [
+       "integrations",
+       "http services",
+       "data exchange"
+      ]
+     }
+    ],
+    "niceSkills": [
+     {
+      "name": "1C:Payroll",
+      "aliases": [
+       "1c:payroll",
+       "зуп"
+      ]
+     },
+     {
+      "name": "Git",
+      "aliases": [
+       "git"
+      ]
+     }
+    ],
+    "minYears": 2,
+    "requiresHigherEducation": false
+   },
+   "demo": true
+  },
+  {
+   "id": "c-v-backend-4",
+   "at": "2026-12-04T12:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-backend",
+   "title": "Python Backend Developer",
+   "category": "Backend",
+   "score": 89,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-analyst-0",
+   "at": "2026-12-04T10:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-analyst",
+   "title": "Data Analyst",
+   "category": "Data и ML",
+   "score": 89,
+   "submitted": true,
+   "demo": true
+  },
+  {
+   "id": "c-v-frontend-2",
+   "at": "2026-12-03T14:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "score": 84,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-analyst-3",
+   "at": "2026-12-03T12:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-analyst",
+   "title": "Data Analyst",
+   "category": "Data и ML",
+   "score": 42,
+   "submitted": true,
+   "demo": true
+  },
+  {
+   "id": "c-out-2-1",
+   "at": "2026-12-02T17:43:15.822Z",
+   "source": "url",
+   "vacancyId": null,
+   "title": "Unity Developer",
+   "category": "Другое",
+   "score": 66,
+   "submitted": false,
+   "url": "https://job.am/en/job/000000003",
+   "draft": {
+    "title": "Unity Developer",
+    "category": "Другое",
+    "level": "Middle",
+    "team": "—",
+    "location": "Gyumri",
+    "format": "Гибрид",
+    "summary": "Mobile games in Unity: game logic, UI, device optimisation.",
+    "requiredSkills": [
+     {
+      "name": "Unity",
+      "aliases": [
+       "unity",
+       "unity3d"
+      ]
+     },
+     {
+      "name": "C#",
+      "aliases": [
+       "c#",
+       "csharp"
+      ]
+     },
+     {
+      "name": "OOP",
+      "aliases": [
+       "oop",
+       "ооп"
+      ]
+     },
+     {
+      "name": "Git",
+      "aliases": [
+       "git"
+      ]
+     }
+    ],
+    "niceSkills": [
+     {
+      "name": "Shaders",
+      "aliases": [
+       "shaders",
+       "shader",
+       "hlsl"
+      ]
+     },
+     {
+      "name": "Zenject",
+      "aliases": [
+       "zenject"
+      ]
+     }
+    ],
+    "minYears": 2,
+    "requiresHigherEducation": false
+   },
+   "demo": true
+  },
+  {
+   "id": "c-v-frontend-5",
+   "at": "2026-12-02T16:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "score": 95,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-qa-1",
+   "at": "2026-12-02T14:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-qa",
+   "title": "QA Engineer",
+   "category": "QA",
+   "score": 95,
+   "submitted": true,
+   "demo": true
+  },
+  {
+   "id": "c-v-frontend-8",
+   "at": "2026-12-01T18:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-frontend",
+   "title": "Frontend Developer",
+   "category": "Frontend",
+   "score": 48,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-designer-0",
+   "at": "2026-12-01T14:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-designer",
+   "title": "UX/UI Designer",
+   "category": "Дизайн",
+   "score": 48,
+   "submitted": false,
+   "demo": true
+  },
+  {
+   "id": "c-v-backend-2",
+   "at": "2026-11-30T18:43:15.822Z",
+   "source": "catalog",
+   "vacancyId": "v-backend",
+   "title": "Python Backend Developer",
+   "category": "Backend",
+   "score": 43,
+   "submitted": true,
+   "demo": true
+  }
+ ],
+ "pool": [
+  {
+   "id": "p-a-01",
+   "name": "Anna Hakobyan",
+   "email": "a.hakobyan@example.am",
+   "resumeFileName": "Hakobyan_resume.pdf",
+   "resumeText": "Anna Hakobyan\nFrontend Developer\na.hakobyan@example.am · +374 91 345 678\n\nSkills\nJavaScript, TypeScript, React, Redux Toolkit, HTML, CSS, SCSS, Git, REST API, Vitest, Vite\n\nWork experience\n03.2022 — present  Digital Solutions LLC, Yerevan, Frontend Developer\n— Moved the customer account from JavaScript to TypeScript and React, reduced production errors by 35%\n— Built a component library used by three product teams\n— Covered critical flows with Vitest and Testing Library tests\n07.2020 — 02.2022  Pixel Web Studio, Yerevan, Junior Layout Developer\n— Responsive landing pages with HTML and SCSS\n— REST API integration, working with Git\n\nEducation\nBachelor of Software Engineering, National Polytechnic University of Armenia, 2020",
+   "addedAt": "2026-12-12T16:43:15.822Z",
+   "lastTitle": "Frontend Developer",
+   "lastScore": 93,
+   "demo": true
+  },
+  {
+   "id": "p-a-02",
+   "name": "Davit Grigoryan",
+   "email": "d.grigoryan@example.am",
+   "resumeFileName": "Grigoryan_resume.pdf",
+   "resumeText": "Davit Grigoryan\nJavaScript Developer\nd.grigoryan@example.am\n\nSkills\nJavaScript, React, HTML, CSS, jQuery\n\nWork experience\n09.2023 — present  Freelance, Web Developer\n— Maintaining an online store on React\n— Building new pages from mockups\n\nEducation\nFrontend Developer course, Armenian Code Academy, 2023",
+   "addedAt": "2026-12-13T15:43:15.822Z",
+   "lastTitle": "Frontend Developer",
+   "lastScore": 57,
+   "demo": true
+  },
+  {
+   "id": "p-a-03",
+   "name": "Lilit Sargsyan",
+   "email": "lilit.sargsyan@example.am",
+   "resumeFileName": "Sargsyan_resume.pdf",
+   "resumeText": "Lilit Sargsyan\nSenior Frontend Engineer\nlilit.sargsyan@example.am · +374 77 220 114\n\nSkills\nTypeScript, JavaScript, React, Next.js, Zustand, HTML, CSS, Git, REST, Jest, Webpack\n\nWork experience\n01.2021 — present  Atlas Fintech, Yerevan, Lead Frontend Developer\n— Led the move to Next.js, cut first render time by 48%\n— Introduced code review and shared ESLint rules for 12 developers\n06.2018 — 12.2020  North Wind Agency, Gyumri, Frontend Developer\n— React SPAs for 20+ clients\n— Webpack build setup\n\nEducation\nMaster of Applied Informatics, Yerevan State University, 2018",
+   "addedAt": "2026-12-11T14:43:15.822Z",
+   "lastTitle": "Frontend Developer",
+   "lastScore": 97,
+   "demo": true
+  },
+  {
+   "id": "p-a-04",
+   "name": "Aram Petrosyan",
+   "email": "aram.petrosyan@example.am",
+   "resumeFileName": "Petrosyan_resume.pdf",
+   "resumeText": "Aram Petrosyan\nPython Developer\naram.petrosyan@example.am · +374 93 118 901\n\nSkills\nPython, Django, DRF, FastAPI, PostgreSQL, Redis, Celery, Docker, GitLab CI, Git\n\nWork experience\n02.2021 — present  DocScan LLC, Yerevan, Backend Developer\n— Designed the REST API of a document recognition service on FastAPI, up to 300 requests per second\n— Moved heavy jobs to Celery queues, reduced API response time 3x\n09.2019 — 01.2021  Logist Startup, Python Developer\n— Backend on Django and PostgreSQL\n— Containerised services with Docker\n\nEducation\nBachelor of Applied Mathematics and Informatics, Yerevan State University, 2019",
+   "addedAt": "2026-12-10T13:43:15.822Z",
+   "lastTitle": "Python Backend Developer",
+   "lastScore": 93,
+   "demo": true
+  },
+  {
+   "id": "p-a-05",
+   "name": "Mariam Avetisyan",
+   "email": "m.avetisyan@example.am",
+   "resumeFileName": "Avetisyan_resume.pdf",
+   "resumeText": "Mariam Avetisyan\nJunior Python developer\nm.avetisyan@example.am\n\nSkills\nPython, Flask, SQLite, Git\n\nWork experience\n06.2025 — present  Alpha Soft LLC, Intern Developer\n— Wrote internal automation scripts in Python\n\nEducation\nBachelor, Russian-Armenian University, 2025",
+   "addedAt": "2026-12-12T12:43:15.822Z",
+   "lastTitle": "Python Backend Developer",
+   "lastScore": 34,
+   "demo": true
+  },
+  {
+   "id": "p-a-06",
+   "name": "Artur Harutyunyan",
+   "email": "a.harutyunyan@example.am",
+   "resumeFileName": "Harutyunyan_resume.pdf",
+   "resumeText": "Artur Harutyunyan\nQA Tester\na.harutyunyan@example.am · +374 98 777 123\n\nSkills\nTest cases, Checklists, Bug reports, Jira, SQL, Postman, Chrome DevTools, Python, Playwright\n\nWork experience\n10.2024 — present  Online Cashbox LLC, Vanadzor, Junior QA\n— Wrote more than 400 test cases for the web account\n— Found and filed 150+ bug reports in Jira\n\nEducation\nQA Engineer course, Armenian Code Academy, 2024",
+   "addedAt": "2026-12-09T20:43:15.822Z",
+   "lastTitle": "QA Engineer",
+   "lastScore": 90,
+   "demo": true
+  },
+  {
+   "id": "p-a-07",
+   "name": "Ani Mkrtchyan",
+   "email": "ani.mkrtchyan@example.am",
+   "resumeFileName": "Mkrtchyan_resume.pdf",
+   "resumeText": "Ani Mkrtchyan\nBeginner tester\nani.mkrtchyan@example.am\n\nSkills\nTesting, Excel",
+   "addedAt": "2026-12-07T19:43:15.822Z",
+   "lastTitle": "QA Engineer",
+   "lastScore": 24,
+   "demo": true
+  },
+  {
+   "id": "p-a-08",
+   "name": "Narek Vardanyan",
+   "email": "n.vardanyan@example.am",
+   "resumeFileName": "Vardanyan_resume.pdf",
+   "resumeText": "Narek Vardanyan\nData Analyst\nn.vardanyan@example.am · +374 94 400 556\n\nSkills\nSQL, Python, Pandas, NumPy, A/B tests, statistics, Power BI, ClickHouse, Airflow\n\nWork experience\n04.2021 — present  Basket Marketplace, Yerevan, Data Analyst\n— Built sales funnel dashboards in Power BI for 6 departments\n— Ran 30+ A/B tests, one of them increased cart conversion by 7%\n\nEducation\nMaster of Data Science, American University of Armenia, 2021",
+   "addedAt": "2026-12-13T18:43:15.822Z",
+   "lastTitle": "Data Analyst",
+   "lastScore": 89,
+   "demo": true
+  },
+  {
+   "id": "p-a-09",
+   "name": "Kristine Ghazaryan",
+   "email": "k.ghazaryan@example.am",
+   "resumeFileName": "Ghazaryan_resume.pdf",
+   "resumeText": "Kristine Ghazaryan\nMarketing Analyst\nk.ghazaryan@example.am\n\nSkills\nExcel, SQL, Google Analytics, Tableau\n\nWork experience\n09.2022 — present  Mediaplan Agency, Analyst\n— Reports on advertising campaigns\n— Visualisation in Tableau\n\nEducation\nBachelor of Marketing, Armenian State University of Economics, 2022",
+   "addedAt": "2026-12-08T17:43:15.822Z",
+   "lastTitle": "Data Analyst",
+   "lastScore": 54,
+   "demo": true
+  },
+  {
+   "id": "p-a-10",
+   "name": "Mane Karapetyan",
+   "email": "m.karapetyan@example.am",
+   "resumeFileName": "Karapetyan_resume.pdf",
+   "resumeText": "Mane Karapetyan\nProduct Designer\nm.karapetyan@example.am · +374 55 901 234\n\nSkills\nFigma, prototyping, UX research, user interviews, design system, responsive design, WCAG\n\nWork experience\n05.2021 — present  Learn EdTech, Yerevan, UX/UI Designer\n— Built a design system of 120 components in Figma\n— Ran 40 user interviews, the onboarding redesign increased activation by 18%\n\nEducation\nGraphic Design, Yerevan State Academy of Fine Arts, 2020",
+   "addedAt": "2026-12-12T17:43:15.822Z",
+   "lastTitle": "UX/UI Designer",
+   "lastScore": 79,
+   "demo": true
+  },
+  {
+   "id": "p-a-11",
+   "name": "Tigran Manukyan",
+   "email": "t.manukyan@example.am",
+   "resumeFileName": "Manukyan_resume.pdf",
+   "resumeText": "Tigran Manukyan\nDevOps Engineer\nt.manukyan@example.am · +374 99 600 708\n\nSkills\nLinux, Docker, Kubernetes, GitLab CI, Terraform, Ansible, Prometheus, Grafana, AWS, Bash\n\nWork experience\n03.2019 — present  Stratus Cloud, Yerevan, DevOps Engineer\n— Moved 40 services to Kubernetes, cut release time from 2 hours to 15 minutes\n— Described the infrastructure in Terraform, set up Prometheus and Grafana monitoring\n08.2016 — 02.2019  Vostok Bank, Linux System Administrator\n— Administered 200+ servers\n— Automation with Ansible and Bash\n\nEducation\nInformation Security, National Polytechnic University of Armenia, 2016",
+   "addedAt": "2026-12-11T16:43:15.822Z",
+   "lastTitle": "DevOps Engineer",
+   "lastScore": 97,
+   "demo": true
+  },
+  {
+   "id": "p-a-12",
+   "name": "Gor Simonyan",
+   "email": "g.simonyan@example.am",
+   "resumeFileName": "Simonyan_resume.pdf",
+   "resumeText": "Gor Simonyan\nSystem Administrator\ng.simonyan@example.am\n\nSkills\nLinux, Docker, Bash, Zabbix\n\nWork experience\n01.2023 — present  TechnoService LLC, System Administrator\n— Office infrastructure support\n— Deploying services in Docker",
+   "addedAt": "2026-12-10T15:43:15.822Z",
+   "lastTitle": "DevOps Engineer",
+   "lastScore": 42,
+   "demo": true
+  },
+  {
+   "id": "p-a-13",
+   "name": "Sona Poghosyan",
+   "email": "s.poghosyan@example.am",
+   "resumeFileName": "Poghosyan_resume.pdf",
+   "resumeText": "Sona Poghosyan\nFrontend Developer\ns.poghosyan@example.am · +374 91 345 001\n\nSkills\nJavaScript, TypeScript, React, HTML, CSS, Git\n\nWork experience\n02.2024 — present  City Services LLC, Yerevan, Frontend Developer\n— Building service booking forms with React and TypeScript\n— Fixed 60+ WCAG accessibility issues\n\nEducation\nBachelor, Yerevan State University, 2023",
+   "addedAt": "2026-12-13T14:43:15.822Z",
+   "lastTitle": "Frontend Developer",
+   "lastScore": 72,
+   "demo": true
+  }
+ ]
+}

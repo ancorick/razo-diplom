@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0369a1" />
+    <meta
+      name="description"
+      content="CV Match — веб-система анализа соответствия резюме и сопроводительных писем требованиям вакансий с помощью ИИ."
+    />
+    <title>CV Match — анализ соответствия резюме вакансии</title>
+    <script>
+      // Apply the saved theme before first paint (same key as src/lib/theme.ts).
+      ;(function () {
+        try {
+          var p = localStorage.getItem('cvmatch:theme')
+          var dark = p === 'dark' || (p !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

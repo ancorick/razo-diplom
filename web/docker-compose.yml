@@ -1,0 +1,25 @@
+# PostgreSQL for local development.
+#   docker compose up -d      (from the web/ folder)
+# Tables and demo data are created by the backend itself on its first start.
+# Host port 5434, so it does not clash with a locally installed PostgreSQL on 5432.
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: cvmatch-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: cvmatch
+      POSTGRES_PASSWORD: cvmatch
+      POSTGRES_DB: cvmatch
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - cvmatch-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cvmatch -d cvmatch"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  cvmatch-pgdata:
